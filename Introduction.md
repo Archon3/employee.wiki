@@ -1,4 +1,4 @@
-## [개요]
+# [개요]
 
 h2 인메모리 DB를 활용한 사원, 부서 CRUD Sample.
 
@@ -9,7 +9,7 @@ h2 http://localhost:8080/h2_console
 
 ***
 
-## [구조]
+# [구조]
 
 1. InitDB Class 에서 초기값 설정.
 
@@ -32,7 +32,7 @@ h2 http://localhost:8080/h2_console
 
 ***
 
-K-Studio 아키텍쳐 비교
+# K-Studio 아키텍쳐 비교
 
 Back-End는 K-Studio 에서 비즈니스 서비스와 SP 로직을 대체하는 것으로 이해할 수 있습니다.
 
