@@ -1,4 +1,4 @@
-# [개요]
+## [개요]
 
 h2 인메모리 DB를 활용한 사원, 부서 CRUD Sample.
 
@@ -7,7 +7,9 @@ swagger3.0 http://localhost:8080/swagger-ui/index.html
 h2 http://localhost:8080/h2_console
 
 
-# [구조]
+***
+
+## [구조]
 
 1. InitDB Class 에서 초기값 설정.
 
