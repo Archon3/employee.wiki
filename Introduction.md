@@ -7,7 +7,6 @@ swagger3.0 http://localhost:8080/swagger-ui/index.html
 h2 http://localhost:8080/h2_console
 
 
-***
 
 # [구조]
 
@@ -30,7 +29,6 @@ h2 http://localhost:8080/h2_console
 * 조회 DTO(WorkTimeQueryResponse) 사용.
 
 
-***
 
 # K-Studio 아키텍쳐 비교
 
